@@ -4,3 +4,5 @@ Lately, I've become more involved in the process of automating the QA in their w
 
 For whom these articles? For all agile team as a whole, as the quality of the product in the agile process is the task of the whole team, without exception.
 
+To begin with, what is QA. Here is a quote:
+`Software quality assurance is an integral part of the entire software development process – monitoring and improving the process, making sure that any agreed-upon standards and procedures are followed, and focuses on the prevention of system errors.`
