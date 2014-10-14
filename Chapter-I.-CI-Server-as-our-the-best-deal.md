@@ -1,1 +1,1 @@
-CI Server as our the best deal
+**CI Server as our the best deal**
