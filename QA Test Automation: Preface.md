@@ -7,7 +7,7 @@ For whom these articles? For all agile team as a whole, as the quality of the pr
 To begin with, what is QA. Here is a quote:
 > Software quality assurance is an integral part of the entire software development process – monitoring and improving the process, making sure that any agreed-upon standards and procedures are followed, and focuses on the prevention of system errors.
 
-In other words, QA is the process whereby everything from requirements gathering to support the running application is done qualitatively. And, quite ochenvidno that it is the task of the team.
+In other words, QA is the process whereby everything from requirements gathering to support the running application is done qualitatively. And, it is obvious that it is the task of the team.
 
 What challenges encountered when involved in the process QA:
 * collection and maintenance requirements (regardless of how management); 
@@ -30,3 +30,12 @@ So, what can be automated (from personal experience):
 * of a report on the results of the test (including tracing bug-tracker and other media tracking test cases); 
 * monitoring the "health" of an application and the early detection of diseases.
 
+And a number of funny things.
+
+By itself, that all these activities should be closely related to each other, to get a clear picture of the situation on the project, and not an abstract canvas. 
+
+Respectively, which I'll explain in the following posts:
+* let us consider some CI servers, tell you about their chips and how they can be used outside the box; 
+* I'll write a couple of posts about what a nice thing bunch TestNG + WebDriver (Selenium 2); 
+* open a separate post reports and their generation in a pleasant way; 
+* tell you about the health of the application page and manageability. 
