@@ -9,5 +9,14 @@ To begin with, what is QA. Here is a quote:
 
 In other words, QA is the process whereby everything from requirements gathering to support the running application is done qualitatively. And, quite ochenvidno that it is the task of the team.
 
+What challenges encountered when involved in the process QA:
+* collection and maintenance requirements (regardless of how management); 
+* management and support environment (base server); 
+* writing test cases, user-story and so on; 
+* writing and Running various tests (unit, performance, integration, etc.); 
+* writing code; 
+* application delivery to the end customer; 
+* ....
+
 
 
