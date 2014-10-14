@@ -39,3 +39,5 @@ Respectively, which I'll explain in the following posts:
 * I'll write a couple of posts about what a nice thing bunch TestNG + WebDriver (Selenium 2); 
 * open a separate post reports and their generation in a pleasant way; 
 * tell you about the health of the application page and manageability. 
+
+And all of this will be in the context of java deploying.
