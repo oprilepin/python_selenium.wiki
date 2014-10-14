@@ -6,6 +6,7 @@ For whom these articles? For all agile team as a whole, as the quality of the pr
 
 To begin with, what is QA. Here is a quote:
 > Software quality assurance is an integral part of the entire software development process – monitoring and improving the process, making sure that any agreed-upon standards and procedures are followed, and focuses on the prevention of system errors.
+
 In other words, QA is the process whereby everything from requirements gathering to support the running application is done qualitatively. And, quite ochenvidno that it is the task of the team.
 
 
