@@ -18,5 +18,15 @@ What challenges encountered when involved in the process QA:
 * application delivery to the end customer; 
 * ....
 
+Since this never happens that all the work necessarily addictive, fun, intense and creative, then at some point will begin to appear boring and the same type of tasks that should be automated, and that there is time for a fascinating, exciting, intense, but you get .
 
+So, what can be automated (from personal experience):
+* unit- launch and integration-tests written by developers after the commit (like CI); 
+* testing database (also CI); 
+* installation of the application on the target server (the ideal interface with one-click "Install"); 
+* assembly installation pack just in one click, with the inclusion of documentation, manuals and other pleasures; 
+* compile and disseminate statistics code (Clover, Cobertura supported by Sonar for java-developers) 
+* run regression tests; 
+* of a report on the results of the test (including tracing bug-tracker and other media tracking test cases); 
+* monitoring the "health" of an application and the early detection of diseases.
 
