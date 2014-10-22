@@ -18,3 +18,6 @@ TeamCity is a product of the guys from JetBrains, that speaks of itself, which i
 * And so forth.
 
 Proceed to CruiseControl. At the time, killed a lot of time fighting with the first version of the server, so that the impression of it was not pretty. As time passed, there was a second version, which became considerably better. UI has changed for the better - there was a comfortable and working dashboard. There is support for .NET (CruiseControl.NET) and ruby (CruiseControl.rb). Plus, I somehow did not find much, but there are disadvantages:
+* through the web interface is difficult to add / view / ... and something else to do with the project; 
+* poor integration with test tools; 
+* problems with extensions (although the same is an extension to work with [php](http://zendframework.ru/articles/continuous-integration-and-cruisecontrol)).
