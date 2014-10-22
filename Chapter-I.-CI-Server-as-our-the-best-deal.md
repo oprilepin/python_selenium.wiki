@@ -5,3 +5,7 @@ So, on the market today CI servers for java-development has the following servic
 * [CruiseControl](http://cruisecontrol.sourceforge.net/)
 * [Apache Continuum](http://continuum.apache.org/)
 * [Jenkins(it also Hudson)](http://jenkins-ci.org/)
+
+Running along the line for each of these servers. 
+
+TeamCity is a product of the guys from JetBrains, that speaks of itself, which is only their IntelliJ IDEA. Right out of the box is support for three languages ​​(Java, .NET, Ruby), self-maven / ant + gradles, able to run under Mac / Linux / Windows (although at one time I had problems running under Windows). There are two editions: free (20 build configurations and 3 agents) and paid (you can take a trial license for 60 days). At this point already made ​​about 50 different plug-ins, all are in one place and simply put. The main chips:
