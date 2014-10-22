@@ -9,7 +9,7 @@ So, on the market today CI servers for java-development has the following servic
 Running along the line for each of these servers. 
 
 TeamCity is a product of the guys from JetBrains, that speaks of itself, which is only their IntelliJ IDEA. Right out of the box is support for three languages ​​(Java, .NET, Ruby), self-maven / ant + gradles, able to run under Mac / Linux / Windows (although at one time I had problems running under Windows). There are two editions: free (20 build configurations and 3 agents) and paid (you can take a trial license for 60 days). At this point already made ​​about 50 different plug-ins, all are in one place and simply put. The main chips:
-* Remote assembly and test commit (can protestit local version of the project from the IDE); 
+* Remote assembly and test commit (can test local version of the project from the IDE); 
 * Grouping tests on the level of importance / risk; 
 * Embedded analytics code (Sonar becomes not necessary); 
 * Easy to work with the collected artifacts throughout history assemblies; 
@@ -32,3 +32,11 @@ Couple general tips:
 * I advise you to put HTML publisher plugin, will be able to publish their own reports; 
 * Sonar plugin set clear - we do not want the smell in the code; 
 * If it is possible to integrate with bug tracker, do it.
+
+Let's start with a simple. How to set up a project, I will not tell, you can read about here, just give advice and tell you about a couple of tricks: 
+* The assembly can be set up not only for a particular node, but also to a group of nodes via regexp; 
+* Use the assembly scheduled to build was available at the right moments (for example, before stand-up meeting); 
+* Pump the always full version of the product and clean maven repository or any other medium, it will save you a lot of time; 
+* For each project is better to have their own version of maven repository, otherwise there will be dependence; 
+* All code analysis leave the share Sonar, so feel free to put a check-mark to use it; 
+* Do not be afraid to have a lot of tasks to different branches and different configurations of assemblies, it will help you when the need arises, something to quickly test or check.
