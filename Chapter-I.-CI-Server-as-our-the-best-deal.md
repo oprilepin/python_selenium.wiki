@@ -27,5 +27,8 @@ We proceed to the Continuum. As well known manufacturer of the product - Apache,
 And we finally got to Jenkins. At the moment, in my opinion, is one of the best CI server for java-developers.
 
 As pause take a look at this comparison matrix of different CI-servers. 
-Continue. I'm so positive I paint Jenkinsne because we have a corporate standard, but also because it is thanks to him, I was able to automate a number of pieces, and, in principle, to improve a number of things. Immediately advise you to read this one document, it contains 7 tips to optimize Jenkins, is useful. 
+Continue. I'm so positive I paint Jenkins because we have a corporate standard, but also because it is thanks to him, I was able to automate a number of pieces, and, in principle, to improve a number of things. Immediately advise you to read this one document, it contains 7 tips to optimize Jenkins, is useful. 
 Couple general tips:
+* I advise you to put HTML publisher plugin, will be able to publish their own reports; 
+* Sonar plugin set clear - we do not want the smell in the code; 
+* If it is possible to integrate with bug tracker, do it.
