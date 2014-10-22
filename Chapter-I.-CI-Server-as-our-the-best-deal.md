@@ -26,3 +26,6 @@ My opinion - is a purely academic interest.
 We proceed to the Continuum. As well known manufacturer of the product - Apache, which means we are waiting for a great integration with maven. Additionally, the application has a nice web interface through which you can create and manage a project. The same advantage is the ease of setup. Has a standard set of functionality - distributed builds, different types of notifications, support for different types of repositories. Out of the box only works with java, and the plug-ins I have not seen hurt. In general, if you need a reliable tool - note the Continuum, a minimum of headaches when installing / setting, then the maximum benefit. 
 And we finally got to Jenkins. At the moment, in my opinion, is one of the best CI server for java-developers.
 
+As pause take a look at this comparison matrix of different CI-servers. 
+Continue. I'm so positive I paint Jenkinsne because we have a corporate standard, but also because it is thanks to him, I was able to automate a number of pieces, and, in principle, to improve a number of things. Immediately advise you to read this one document, it contains 7 tips to optimize Jenkins, is useful. 
+Couple general tips:
