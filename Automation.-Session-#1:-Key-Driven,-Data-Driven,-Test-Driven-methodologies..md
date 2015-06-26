@@ -1,0 +1,5 @@
+### Keyword Driven.![](https://www.google.com/search?q=Keyword-driven+testing&es_sm=122&source=lnms&tbm=isch&sa=X&ei=wiCNVfvGKInlUeTagOAJ&ved=0CAcQ_AUoAQ&biw=1680&bih=905#imgrc=A5aFcRCYppIx7M%253A%3BeFFGFPW04-QpFM%3Bhttp%253A%252F%252Fwww.tutorialspoint.com%252Fsoftware_testing_dictionary%252Fimages%252Fkeyword_driven_testing.jpg%3Bhttp%253A%252F%252Fwww.tutorialspoint.com%252Fsoftware_testing_dictionary%252Fkeyword_driven_testing.htm%3B352%3B250)
+***
+
+
+**Keyword-driven testing**, also known as _table-driven testing_ or action word based testing, is a software testing methodology suitable for both manual and automated testing. This method separates the documentation of test cases -including the data to use- from the prescription of the way the test cases are executed. As a result it separates the test creation process into two distinct stages: a design and development stage, and an execution stage.
