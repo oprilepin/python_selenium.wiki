@@ -22,7 +22,7 @@ Page objects are most commonly used in testing, but can also be used to provide 
 
 It's common to write tests using some form of DomainSpecificLanguage, such as Cucumber or an internal DSL. If you do this it's best to layer the testing DSL over the page objects so that you have a parser that translates DSL statements into calls on the page object.
 
-> If you have WebDriver APIs in your test methods, You're Doing It Wrong. -- Simon Stewart.
+**> If you have WebDriver APIs in your test methods, You're Doing It Wrong. -- Simon Stewart.**
 
 Page objects are a classic example of encapsulation - they hide the details of the UI structure and widgetry from other components (the tests). It's a good design principle to look for situations like this as you develop - ask yourself "how can I hide some details from the rest of the software?" As with any encapsulation this yields two benefits. I've already stressed that by confining logic that manipulates the UI to a single place you can modify it there without affecting other components in the system. A consequential benefit is that it makes the client (test) code easier to understand because the logic there is about the intention of the test and not cluttered by UI details.
 
